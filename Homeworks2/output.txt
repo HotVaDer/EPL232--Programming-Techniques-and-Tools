@@ -1,0 +1,8 @@
+ H 
+ K  Br
+ Ca O  H  O  H 
+ H  H  O 
+ C  C  H  H  H  H  H  H  H  H  H  H  H  H  O  O  O  O  O  O 
+ Ni N  O  O  O  N  O  O  O 
+ Co Co Co Fe C  N  C  N  C  N  C  N  C  N  C  N  Fe C  N  C  N  C  N  C  N  C  N  C  N 
+ Ca He Co O  O  O  O  O  C  N  C  N  C  N  C  N  C  N  C  N  Co O  O  O  O  O  C  N  C  N  C  N  C  N  C  N  C  N  Ca He Co O  O  O  O  O  C  N  C  N  C  N  C  N  C  N  C  N  Co O  O  O  O  O  C  N  C  N  C  N  C  N  C  N  C  N 
